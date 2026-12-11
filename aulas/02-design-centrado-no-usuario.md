@@ -1,10 +1,10 @@
 # 02 - Design Centrado no Usuário
 
-## 🎯 Objetivo
+## Objetivo
 
-Compreender princípios de Design Centrado no Usuário e aplicá-los na definição de problemas e soluções.
+Compreender os princípios do Design Centrado no Usuário (DCU) e aplicá-los na definição de problemas e soluções.
 
-## 📚 Conteúdo
+## Conteúdo
 
 ### O usuário como referência
 
@@ -28,17 +28,21 @@ Comece por:
 
 ### Contexto de uso
 
-Considere ambiente, dispositivo, frequência, limitações, experiência prévia e pressão de tempo.
+Considere ambiente, dispositivo, frequência de uso, limitações, experiência prévia e pressão de tempo.
 
-## 📝 Exercícios
+## Exercícios
 
 1. Escolha um sistema digital.
 2. Identifique seus principais usuários.
 3. Descreva três necessidades.
 4. Registre três possíveis problemas de experiência.
 
-## 🚀 Desafio
+## Desafio
 
 Escreva um problema de UX no formato:
 
 **Usuário + situação + dificuldade + impacto.**
+
+---
+
+[Módulo anterior: 01 - Introdução à User Experience](./01-introducao-user-experience.md) | [Voltar ao índice](../README.md) | [Próximo módulo: 03 - Pesquisa com Usuários](./03-pesquisa-com-usuarios.md)

@@ -1,10 +1,10 @@
 # 04 - Personas e Jornada do Usuário
 
-## 🎯 Objetivo
+## Objetivo
 
-Representar usuários e compreender sua experiência ao longo de uma interação.
+Representar grupos de usuários e compreender sua experiência ao longo de uma interação.
 
-## 📚 Persona
+## Persona
 
 Uma persona é uma representação de um grupo de usuários baseada em informações relevantes para o projeto.
 
@@ -18,7 +18,7 @@ Inclua:
 
 Evite criar uma persona apenas com informações decorativas.
 
-## 🧭 Jornada do usuário
+## Jornada do usuário
 
 A jornada pode representar:
 
@@ -30,12 +30,16 @@ A jornada pode representar:
 
 Para cada etapa, registre ações, pensamentos, emoções, dores e oportunidades.
 
-## 📝 Exercícios
+## Exercícios
 
-1. Crie uma persona para um sistema acadêmico.
+1. Crie uma persona para um sistema acadêmico (você pode utilizar o modelo em [templates/persona-e-jornada.md](../templates/persona-e-jornada.md)).
 2. Descreva cinco etapas da jornada dessa persona.
 3. Identifique três pontos de dor.
 
-## 🚀 Desafio
+## Desafio
 
 Transforme um ponto de dor da jornada em uma oportunidade de melhoria.
+
+---
+
+[Módulo anterior: 03 - Pesquisa com Usuários](./03-pesquisa-com-usuarios.md) | [Voltar ao índice](../README.md) | [Próximo módulo: 05 - Arquitetura da Informação](./05-arquitetura-da-informacao.md)

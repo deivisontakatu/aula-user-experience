@@ -1,14 +1,14 @@
 # 01 - Introdução à User Experience
 
-## 🎯 Objetivo
+## Objetivo
 
-Compreender o conceito de User Experience (UX), seus elementos e sua relação com produtos e serviços digitais.
+Compreender o conceito de User Experience (UX), seus elementos fundamentais e sua relação com produtos e serviços digitais.
 
-## 📚 Conteúdo
+## Conteúdo
 
 ### O que é UX?
 
-User Experience, ou Experiência do Usuário, corresponde ao conjunto de percepções e respostas que uma pessoa vivencia ao interagir com um produto, sistema ou serviço.
+User Experience (UX), ou Experiência do Usuário, corresponde ao conjunto de percepções e respostas que uma pessoa vivencia ao interagir com um produto, sistema ou serviço.
 
 UX envolve aspectos como:
 
@@ -28,18 +28,18 @@ UX envolve aspectos como:
 
 ### Exemplo
 
-Uma aplicação pode ter uma interface visualmente bonita, mas apresentar:
+Uma aplicação pode ter uma interface visualmente atraente, mas apresentar:
 
 - navegação confusa;
 - mensagens de erro incompreensíveis;
 - excesso de etapas;
-- dificuldade para usuários de teclado.
+- dificuldade de uso para pessoas que navegam apenas pelo teclado.
 
 Nesse caso, a aparência pode ser boa, mas a experiência ainda pode ser ruim.
 
-## 💻 Exemplo prático
+## Exemplo prático
 
-Abra `Exemplo/index.html` e identifique elementos relacionados a:
+Abra o arquivo [exemplos/fundamentos/index.html](../exemplos/fundamentos/index.html) no navegador e identifique elementos relacionados a:
 
 - clareza;
 - feedback;
@@ -47,20 +47,24 @@ Abra `Exemplo/index.html` e identifique elementos relacionados a:
 - acessibilidade;
 - prevenção de erros.
 
-## 📝 Exercícios
+## Exercícios
 
 1. Defina UX com suas próprias palavras.
 2. Diferencie UX e UI.
 3. Cite três fatores que podem melhorar a experiência de um usuário.
 4. Escolha um aplicativo que você utiliza e identifique dois pontos positivos e dois problemas de UX.
 
-## 🚀 Desafio
+## Desafio
 
 Escolha uma interface conhecida e registre cinco observações sobre a experiência do usuário.
 
-## ✅ Checklist
+## Checklist
 
 - [ ] Compreendi o conceito de UX.
 - [ ] Diferenciei UX e UI.
 - [ ] Identifiquei problemas de experiência.
 - [ ] Analisei uma interface real.
+
+---
+
+[Voltar ao índice](../README.md) | [Próximo módulo: 02 - Design Centrado no Usuário](./02-design-centrado-no-usuario.md)
